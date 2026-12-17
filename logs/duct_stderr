@@ -1,0 +1,55 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:36:58,752 [    INFO] Validating 26 files
+2026-12-17 13:37:09,774 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,299 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,329 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,451 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,483 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,934 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:10,986 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:11,612 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:37:41,707 [    INFO] [1/26] sub-Fig4-5-Uni1200ns-15/sub-Fig4-5-Uni1200ns-15_ses-BPAE-5xUnipolar-1200ns_image.nwb: OK
+2026-12-17 13:37:42,278 [    INFO] [2/26] sub-Fig4-5-Bi1200ns-14/sub-Fig4-5-Bi1200ns-14_ses-BPAE-5xBipolar-1200ns_image.nwb: OK
+2026-12-17 13:37:42,320 [    INFO] [3/26] sub-Fig4-5-Uni1200ns-01/sub-Fig4-5-Uni1200ns-01_ses-BPAE-5xUnipolar-1200ns_image.nwb: OK
+2026-12-17 13:37:46,292 [    INFO] [4/26] sub-Fig4-5-Bi100us-11/sub-Fig4-5-Bi100us-11_ses-BPAE-5xBipolar-100us_image.nwb: OK
+2026-12-17 13:37:46,336 [    INFO] [5/26] sub-Fig4-5-Uni50us-03/sub-Fig4-5-Uni50us-03_ses-BPAE-5xUnipolar-50us_obj-o92bhj_image.nwb: OK
+2026-12-17 13:37:46,406 [    INFO] [6/26] sub-Fig4-5-Bi100us-13/sub-Fig4-5-Bi100us-13_ses-BPAE-5xBipolar-100us_image.nwb: OK
+2026-12-17 13:37:47,459 [    INFO] [7/26] sub-Fig4-5-Bi500us-08/sub-Fig4-5-Bi500us-08_ses-BPAE-5xBipolar-500us_image.nwb: OK
+2026-12-17 13:37:48,720 [    INFO] [8/26] sub-Fig4-5-Uni50us-03/sub-Fig4-5-Uni50us-03_ses-BPAE-5xUnipolar-50us_obj-wlwhic_image.nwb: OK
+2026-12-17 13:38:15,284 [    INFO] [9/26] sub-Fig4-5-Uni300ns-01/sub-Fig4-5-Uni300ns-01_ses-BPAE-5xUnipolar-300ns_image.nwb: OK
+2026-12-17 13:38:20,068 [    INFO] [10/26] sub-Fig4-5-Bi300ns-15/sub-Fig4-5-Bi300ns-15_ses-BPAE-5xBipolar-300ns_image.nwb: OK
+2026-12-17 13:38:20,783 [    INFO] [11/26] sub-Fig4-5-Bi300ns-08/sub-Fig4-5-Bi300ns-08_ses-BPAE-5xBipolar-300ns_image.nwb: OK
+2026-12-17 13:38:22,126 [    INFO] [12/26] sub-Fig4-5-Bi50us-08/sub-Fig4-5-Bi50us-08_ses-BPAE-5xBipolar-50us_image.nwb: OK
+2026-12-17 13:38:22,274 [    INFO] [13/26] sub-Fig4-5-Uni50us-05/sub-Fig4-5-Uni50us-05_ses-BPAE-5xUnipolar-50us_image.nwb: OK
+2026-12-17 13:38:23,258 [    INFO] [14/26] sub-Fig4-5-Bi300ns-04/sub-Fig4-5-Bi300ns-04_ses-BPAE-5xBipolar-300ns_image.nwb: OK
+2026-12-17 13:38:23,766 [    INFO] [15/26] sub-Fig4-5-Uni300ns-16/sub-Fig4-5-Uni300ns-16_ses-BPAE-5xUnipolar-300ns_image.nwb: OK
+2026-12-17 13:38:28,103 [    INFO] [16/26] sub-Fig4-5-Bi500us-10/sub-Fig4-5-Bi500us-10_ses-BPAE-5xBipolar-500us_image.nwb: OK
+2026-12-17 13:38:54,462 [    INFO] [17/26] sub-Fig4-5-Uni100us-10/sub-Fig4-5-Uni100us-10_ses-BPAE-5xUnipolar-100us_image.nwb: OK
+2026-12-17 13:38:57,601 [    INFO] [18/26] sub-Fig4-5-Uni300ns-09/sub-Fig4-5-Uni300ns-09_ses-BPAE-5xUnipolar-300ns_image.nwb: OK
+2026-12-17 13:38:58,691 [    INFO] [19/26] sub-Fig4-5-Bi50us-06/sub-Fig4-5-Bi50us-06_ses-BPAE-5xBipolar-50us_image.nwb: OK
+2026-12-17 13:39:00,302 [    INFO] [20/26] sub-Fig4-5-Uni100us-08/sub-Fig4-5-Uni100us-08_ses-BPAE-5xUnipolar-100us_image.nwb: OK
+2026-12-17 13:39:00,330 [    INFO] [21/26] sub-Fig4-5-Uni500us-07/sub-Fig4-5-Uni500us-07_ses-BPAE-5xUnipolar-500us_image.nwb: OK
+2026-12-17 13:39:01,871 [    INFO] [22/26] sub-Fig4-5-Bi1200ns-02/sub-Fig4-5-Bi1200ns-02_ses-BPAE-5xBipolar-1200ns_image.nwb: OK
+2026-12-17 13:39:02,306 [    INFO] [23/26] sub-Fig4-5-Bi1200ns-03/sub-Fig4-5-Bi1200ns-03_ses-BPAE-5xBipolar-1200ns_image.nwb: OK
+2026-12-17 13:39:02,397 [    INFO] [24/26] sub-Fig4-5-Bi100us-09/sub-Fig4-5-Bi100us-09_ses-BPAE-5xBipolar-100us_image.nwb: OK
+2026-12-17 13:39:32,644 [    INFO] [25/26] sub-Fig4-5-Uni500us-09/sub-Fig4-5-Uni500us-09_ses-BPAE-5xUnipolar-500us_image.nwb: OK
+2026-12-17 13:39:35,778 [    INFO] [26/26] sub-Fig4-5-Uni100us-12/sub-Fig4-5-Uni100us-12_ses-BPAE-5xUnipolar-100us_image.nwb: OK
+2026-12-17 13:39:36,962 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 26
+By severity:
+  INFO: 26
+By validator:
+  dandi: 26
+By standard:
+  DANDI-LAYOUT: 26
+2026-12-17 13:39:36,962 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.36.56Z-3810.log
+2026-12-17 13:39:37,614 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.39.37Z-11491.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
